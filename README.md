@@ -36,6 +36,7 @@ Kurzy nejsou všechno — skvělá jsou i videa zdarma na internetu. Tyhle kaná
 
 * **Penetrační testování prakticky** (robot_dreams, 2025, 18h, lektor: Patrik Žák - Penetrační tester, SYSNETSHIELD, [kurz](https://robotdreams.cz/course/455-penetration-tester)) – Kali Linux, Nmap, OpenVAS, Metasploit, ZAP, phishing, bruteforcing, reverse shell, privilege escalation, reporting
 * **Ofenzivní bezpečnost a Red Teaming v praxi** (robot_dreams, 2026, 18h, lektor: Petr Váchal - Ethical Hacker, BEMOP s.r.o., [kurz](https://robotdreams.cz/course/331-stan-se-etickym-hackerem)) – OSINT, enumerace služeb, útoky na hesla, exploitace zranitelností, eskalace oprávnění, Active Directory hacking, LOTL techniky, vlastní malware, C2 frameworky, pivoting, testování webových aplikací, AI v hackingu
+* **Bezpečnost AI aplikací** (robot_dreams, 2026, 18h, lektor: Tomáš Kubica - Cloud & AI Apps Senior Solution Engineer, Microsoft, [kurz](https://robotdreams.cz/course/938-bezpecnost-ai-aplikaci)) – zabezpečení LLM aplikací (chatboty, RAG, agenti), prompt injection a guardrails, threat modeling, red teaming (PyRIT, garak), bezpečnostní testy v CI/CD, AI supply chain, EU AI Act, NIST AI RMF, závěrečný projekt hodnocen plným počtem bodů (certifikát o úspěšném absolvování)
 * **CCNA 1-4** (Cisco Networking Academy, 2006) – síťové technologie, routing, switching
 
 ## Kurzy, které mě nyní zajímají
@@ -44,7 +45,6 @@ Termíny běhů odpovídají stavu k 21. 10. 2026, u dlouhodobě zvažovaných k
 
 ### Probíhající
 
-* **Bezpečnost AI aplikací** (v učebně pod názvem „Kyberbezpečnost AI aplikací"; robot_dreams, podzim 2026 – zapsán 31. 8. 2026 v rámci letní akce 1+1, 12 lekcí, lektor: Tomáš Kubica - Cloud & AI Apps Senior Solution Engineer, Microsoft, [kurz](https://robotdreams.cz/course/938-bezpecnost-ai-aplikaci)) – zabezpečení LLM aplikací (chatboty, RAG, agenti), prompt injection a guardrails, threat modeling, red teaming (PyRIT, garak), bezpečnostní testy v CI/CD, AI supply chain, EU AI Act, NIST AI RMF; běh: 3. 9. – 15. 10. 2026, po + čt 18:00–19:30; všechny lekce proběhly, zbývá odevzdat závěrečný projekt
 * **Game design pro začátečníky** (SKVOT – sesterská značka robot_dreams, obě provozuje Laba Czech vzdělávání s.r.o.; podzim 2026 – uhrazeno 31. 8. 2026 v rámci akce 1+1 kvůli vývoji vlastní hry [IronHell](https://ironhell.krato.cz), lektorky: Katarína Ferencová - Senior Expert Technical Designer, Elsewhere Entertainment (Activision), a Lenka Krsová - Living World Designer, Fool's Theory, [kurz](https://skvt.cz/course/122-game-design-pro-zacatecniky)) – role v herním vývoji, game design dokument, Unreal Engine 5 a Blueprint skriptování, psychologie hráče, herní mechaniky, level design, storytelling, vyvažování, AI a multiplayer; běh: 15. 9. – 15. 12. 2026, út + čt 18:00–19:30 (26 lekcí); k 21. 10. 2026 proběhlo 11 lekcí a odevzdal jsem první ze zhruba čtyř domácích úkolů
 
 ### Plánované
