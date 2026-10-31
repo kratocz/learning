@@ -9,7 +9,7 @@ Aktualizace sekce „Kurzy, které mě nyní zajímají" v [README.md](../../../
 
 ## Kroky
 
-1. **Kontext z paměti:** přečti memory soubor `robotdreams-courses-context.md` (předplacené kurzy, obchodní kontakt, jak stahovat stránky). Zjisti z README datum „stav k …" — od něj se sbírají novinky.
+1. **Kontext z paměti a repa:** přečti memory soubor `robotdreams-courses-context.md` (předplacené kurzy, obchodní kontakt, průběh jednání) a sekci „Práce se zdroji" v [AGENTS.md](../../../AGENTS.md) (jak stahovat stránky, rate limit). Zjisti z README datum „stav k …" — od něj se sbírají novinky.
 
 2. **Sběr zdrojů (paralelně):**
    - **Gmail:** `search_threads` s dotazem na domény robotdreams.cz a l-a-b-a.cz (from i to) od data posledního stavu; vlákna čti přes `get_thread` s `messageFormat: PLAIN_TEXT`.
@@ -20,9 +20,12 @@ Aktualizace sekce „Kurzy, které mě nyní zajímají" v [README.md](../../../
 
 4. **Zápis:**
    - README: aktualizuj řádky kurzů v sekci „Kurzy, které mě nyní zajímají" a datum „Termíny běhů odpovídají stavu k …"; ceny do README nepatří.
-   - Aktivní `selection-*.md` (existuje-li): doplň sekci „Průběh" o časovou osu nových událostí a aktualizuj dotčené tabulky a body k ověření.
+   - Dokončený kurz (proběhly lekce a závěrečný projekt je ohodnocený) přesuň z „Probíhající" do „Absolvované kurzy", do tematické podsekce, ve formátu ostatních řádků: `(poskytovatel, rok, Nh, lektor: …, [kurz](…)) – témata, závěrečný projekt: …`. Hodiny = počet lekcí × 1,5 h (lekce mají ~90 min); údaje o zápisu a termínech běhu vypusť.
+   - Aktivní `selection-*.md` (existuje-li): doplň sekci „Průběh" o časovou osu nových událostí a aktualizuj řádek Status, dotčené tabulky a sekci „Co ověřit u robot_dreams".
    - Paměť: aktualizuj `robotdreams-courses-context.md` (stav, termíny, výsledky jednání).
 
 5. **Kontrola před commitem:** jméno firmy, která kurzy hradí, nesmí být v žádném commitovaném souboru (hlídá i hookify pravidlo) — `git grep` přes staged obsah. Ceny a fakturační detaily patří jen do `selection-*.md`, ne do README.
 
 6. **Commit nabídni, neprováděj** — konvenční zpráva česky (`docs: …`), push jen na výslovné přání.
+
+7. **CV:** změnily-li se absolvované, probíhající nebo plánované kurzy, připomeň uživateli aktualizaci CV podle [AGENTS.md](../../../AGENTS.md) (zhuštěná kopie ve všech třech jazykových verzích). Běží-li session v repu CV, stačí jí poslat zadání — co se změnilo, se kterými commity tohoto repa, a omezení z AGENTS.md (jméno firmy, ceny, hodnocení třetích osob).
