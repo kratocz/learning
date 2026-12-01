@@ -45,7 +45,7 @@ Termíny běhů odpovídají stavu k 21. 10. 2026, u dlouhodobě zvažovaných k
 
 ### Probíhající
 
-* **Game design pro začátečníky** (SKVOT – sesterská značka robot_dreams, obě provozuje Laba Czech vzdělávání s.r.o.; podzim 2026 – uhrazeno 31. 8. 2026 v rámci akce 1+1 kvůli vývoji vlastní hry [IronHell](https://ironhell.krato.cz), lektorky: Katarína Ferencová - Senior Expert Technical Designer, Elsewhere Entertainment (Activision), a Lenka Krsová - Living World Designer, Fool's Theory, [kurz](https://skvt.cz/course/122-game-design-pro-zacatecniky)) – role v herním vývoji, game design dokument, Unreal Engine 5 a Blueprint skriptování, psychologie hráče, herní mechaniky, level design, storytelling, vyvažování, AI a multiplayer; běh: 15. 9. – 15. 12. 2026, út + čt 18:00–19:30 (26 lekcí); k 21. 10. 2026 proběhlo 11 lekcí a odevzdal jsem první ze zhruba čtyř domácích úkolů
+* **Game design pro začátečníky** (SKVOT – sesterská značka robot_dreams, obě provozuje Laba Czech vzdělávání s.r.o.; podzim 2026 – uhrazeno 31. 8. 2026 v rámci akce 1+1 kvůli vývoji vlastní hry [IronHell](https://ironhell.krato.cz) a dalších her v budoucnu, lektorky: Katarína Ferencová - Senior Expert Technical Designer, Elsewhere Entertainment (Activision), a Lenka Krsová - Living World Designer, Fool's Theory, [kurz](https://skvt.cz/course/122-game-design-pro-zacatecniky)) – role v herním vývoji, game design dokument, Unreal Engine 5 a Blueprint skriptování, psychologie hráče, herní mechaniky, level design, storytelling, vyvažování, AI a multiplayer; běh: 15. 9. – 15. 12. 2026, út + čt 18:00–19:30 (26 lekcí); k 21. 10. 2026 proběhlo 11 lekcí a odevzdal jsem první ze zhruba čtyř domácích úkolů
 
 ### Plánované
 
